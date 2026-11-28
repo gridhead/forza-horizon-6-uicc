@@ -1,0 +1,8 @@
+286c286
+<                     <local:WrapListBox Style="{StaticResource H_Style_FullScreenCarousel}"
+---
+>                     <local:WrapListBox Style="{StaticResource H_Style_FullScreenCarousel_FourRows}"
+293c293
+<                                     Style="{StaticResource A_Style_ControlTemplate_UserContent_SidePanel_ThreeRowsCarousel}"
+---
+>                                     Style="{StaticResource A_Style_ControlTemplate_UserContent_SidePanel_FourRowsFullScreenCarousel}"

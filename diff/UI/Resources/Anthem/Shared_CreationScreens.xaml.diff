@@ -1,0 +1,9 @@
+271c271,276
+<     
+---
+> 
+>     <Style x:Key="A_Style_ControlTemplate_UserContent_SidePanel_FourRowsFullScreenCarousel"
+>            TargetType="Control">
+>         <Setter Property="Height" Value="1002" />
+>     </Style>
+> 

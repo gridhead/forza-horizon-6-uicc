@@ -1,0 +1,13 @@
+64a65,66
+>     <local:LinearTransformConverter x:Key="A_LinearTransformConverter_UniversalScale" Scale="0.8" />
+> 
+76,77c78,79
+<                 <ScaleTransform ScaleX="{Binding Path=ScaleValue, Source={StaticResource PART_UIResolutionScaler}}"
+<                                 ScaleY="{Binding Path=ScaleValue, Source={StaticResource PART_UIResolutionScaler}}" />
+---
+>                 <ScaleTransform ScaleX="{Binding Path=ScaleValue, Source={StaticResource PART_UIResolutionScaler}, Converter={StaticResource A_LinearTransformConverter_UniversalScale}}"
+>                                 ScaleY="{Binding Path=ScaleValue, Source={StaticResource PART_UIResolutionScaler}, Converter={StaticResource A_LinearTransformConverter_UniversalScale}}" />
+82c84
+<                 <ScaleTransform3D ScaleZ="{Binding Path=ScaleValue, Source={StaticResource PART_UIResolutionScaler}}" />
+---
+>                 <ScaleTransform3D ScaleZ="{Binding Path=ScaleValue, Source={StaticResource PART_UIResolutionScaler}, Converter={StaticResource A_LinearTransformConverter_UniversalScale}}" />

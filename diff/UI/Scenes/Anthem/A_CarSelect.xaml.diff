@@ -1,0 +1,25 @@
+668c668
+<                        Margin="0,96,0,0">
+---
+>                        Margin="0">
+670c670
+<                     <StackPanel>
+---
+>                     <StackPanel VerticalAlignment="Center">
+697c697
+<                             <local:WrapListBox Style="{StaticResource H_Style_FullScreenCarousel}"
+---
+>                             <local:WrapListBox Style="{StaticResource H_Style_FullScreenCarousel_FourRows}"
+714c714
+<                                            Height="748">
+---
+>                                            Height="1000">
+940c940
+<                                                                 <DockPanel>
+---
+>                                                                 <DockPanel LastChildFill="False">
+1020c1020,1021
+<                                                                     <DockPanel Visibility="{Binding TireLevel, Converter={StaticResource H_Converter_TyreLevelToIconVisibility}}">
+---
+>                                                                     <DockPanel DockPanel.Dock="Top"
+>                                                                                Visibility="{Binding TireLevel, Converter={StaticResource H_Converter_TyreLevelToIconVisibility}}">

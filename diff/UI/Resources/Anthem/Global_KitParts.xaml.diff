@@ -1,0 +1,44 @@
+4545a4546
+>     <Double x:Key="H_Height_FullScreenCarousel_FourRows">1011</Double>
+4726a4728,4768
+>     </Style>
+> 
+>     <Style x:Key="H_Style_FullScreenCarousel_Separator_FourRows"
+>            TargetType="ListBoxItem"
+>            BasedOn="{StaticResource H_Style_FullScreenCarousel_Separator}">
+>         <Setter Property="Height" Value="{Convert {StaticResource H_Height_FullScreenCarousel_FourRows}, Converter={LinearTransformConverter Add=-11}}" />
+>     </Style>
+> 
+>     <ControlTemplate
+>         x:Key="H_Template_FullScreenCarousel_FourRows"
+>         TargetType="{x:Type WrapListBox}">
+>         <VirtualizingWrapPanel
+>             IsItemsHost="True"
+>             OverrideAcrossNavigation="{TemplateBinding OverrideAcrossNavigation}"
+>             ScrollOrientation="Horizontal"
+>             ItemWidth="{TemplateBinding ItemWidth}"
+>             ItemHeight="{TemplateBinding ItemHeight}"
+>             EmptyItemStyle="{TemplateBinding EmptyItemStyle}"
+>             SeparatorItemStyle="{StaticResource H_Style_FullScreenCarousel_Separator_FourRows}"
+>             SeparatorPlacement="{Binding SeparatorPlacementFunc, RelativeSource={RelativeSource AncestorType=Page}}"
+>             SelectionLimitTop="{TemplateBinding SelectionLimitTop}"
+>             SelectionLimitBottom="{TemplateBinding SelectionLimitBottom}"
+>             Tag="{TemplateBinding WrapSelection}"
+>             ScrollWindowMin="{Binding ScrollWindowMin, RelativeSource={RelativeSource TemplatedParent}, Mode=OneWayToSource}"
+>             ScrollWindowMax="{Binding ScrollWindowMax, RelativeSource={RelativeSource TemplatedParent}, Mode=OneWayToSource}"
+>             ScrollWindowSize="{Binding ScrollWindowSize, RelativeSource={RelativeSource TemplatedParent}, Mode=OneWayToSource}"
+>             ScrollWindowValue="{Binding ScrollWindowValue, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}"
+>             Style="{StaticResource H_VirtualizingWrapPanel_Default}">
+>             <VirtualizingWrapPanel.RenderTransform>
+>                 <TranslateTransform
+>                     X="{Binding Path=(BlendValue.Output), RelativeSource={RelativeSource AncestorType=VirtualizingWrapPanel}}" />
+>             </VirtualizingWrapPanel.RenderTransform>
+>         </VirtualizingWrapPanel>
+>     </ControlTemplate>
+> 
+>     <Style
+>         x:Key="H_Style_FullScreenCarousel_FourRows"
+>         TargetType="{x:Type WrapListBox}"
+>         BasedOn="{StaticResource H_Style_FullScreenCarousel}">
+>         <Setter Property="Template" Value="{StaticResource H_Template_FullScreenCarousel_FourRows}" />
+>         <Setter Property="Height" Value="{StaticResource H_Height_FullScreenCarousel_FourRows}" />

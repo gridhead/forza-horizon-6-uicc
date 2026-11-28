@@ -1,0 +1,16 @@
+523c523
+<                     Height="594"
+---
+>                     Height="768"
+909d908
+<                                         CanContentScroll="True"
+911c910
+<                                         VerticalScrollBarVisibility="Visible"
+---
+>                                         VerticalScrollBarVisibility="Disabled"
+913,915c912
+<                                         Focusable="True"
+<                                         KeepSelectionOnScreen="True"
+<                                         AllowUnFocusedScrolling="True">
+---
+>                                         Focusable="False">
